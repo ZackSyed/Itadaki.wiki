@@ -1,45 +1,42 @@
 # Database Schema
 
-**Users**
+## `Users`
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
-| id 	| integer 	| not null, primary_key 	|
-| username 	| string 	| not null, indexed 	|
-| email 	| string 	| allow null, unique, indexed 	|
-| password_digest 	| string 	| not null 	|
-| session_token 	| string 	| not null  	|
-| debt	| integer 	| allow null    |
+|---------------| --------------|---------------|
+| `id` 	| integer | not null, `primary_key` |
+| `username` | string | not null, unique, indexed |
+| `email`| string| allow null, unique, indexed 	|
+| `password_digest` | string | not null |
+| `session_token` | string | not null  	|
 
-+ index username for fast lookup
++ index on `[username, email], unique: true 
 + email is optional, they can subscribe for notifications
-+ has_one debt, is the total amount owed. 
-+ has_many friends, checks (IOU's), groups, comments.
++ `has_one` debt, the total amount owed. 
++ `has_many` friends, checks (IOU's), groups, comments.
 
 
-**Check's** - This is a table for the checks that were split. 
+## `Check's` 
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
-| id 	| integer 	| not null, primary_key 	|
-| name 	| string 	| not null, indexed 	|
-| your_split 	| integer	| allow null 	|
-| restaurant_id	| integer 	| foreign_key, not null	|
-| settled	| boolean 	| default: false	|
-| group_id	| integer | foreign_key, allow null	|
-| lender_id | integer | foreign_key, allow null	|
+|---------------| --------------|---------------|
+| `id` 	| integer | not null, `primary_key` 	|
+| `name` | string | not null, indexed 	|
+| `restaurant_id`| integer | `foreign_key`, not null	|
+| `settled`| boolean | `default: false`	|
+| `group_id`| integer | `foreign_key`, allow null	|
+| `lender_id` | integer | `foreign_key`, allow null	|
 
-
-+ belongs to a group, with all the participants in the split
++ `group_id` references `group`  
 + can be null, if only splitting with one other person.
-+ belongs to lender, a user who paid the bill. (leader of the group)
++ `lender_id` references `user`, a user who paid the bill. (leader of the group)
 + belongs to a restaurant
 + keeps track of where check came from (restaurant)
 
 **Restaurant's** 
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
+|---------------| --------------|---------------|
 | id 	| integer 	| not null, primary_key 	|
 | name 	| string 	| not null, indexed 	|
 | location	| string	| not null 	|
@@ -51,7 +48,7 @@
 **FRIENDS** 
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
+|---------------| --------------|---------------|
 | id 	| integer 	| not null, primary_key 	|
 | friend_id 	| integer 	| not null, 	|
 | user_id	| integer 	| not null 	|
@@ -64,7 +61,7 @@
 ** COMMENTS**
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
+|---------------| --------------|---------------|
 | id 	| integer 	| not null, primary_key |
 | title 	| string 	| not null, indexed|
 | comment	| string 	| not null |
@@ -76,10 +73,10 @@
 **GROUP**
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
-| id 	| integer 	| not null, primary_key |
-| group_name 	| string 	| not null, indexed|
-| opener_id	| integer | foreign_key, not null |
+|---------------| --------------|---------------|
+| id | integer | not null, primary_key |
+| group_name 	| string | not null, indexed|
+| leader_id	| integer | foreign_key, not null |
 | participant_id| integer | foreign_key, allow null|
 
 + belongs to the one who opened a check.  
@@ -88,12 +85,12 @@
 **SPLIT** (Join table) 
 
 |  column name 	|   data type 	|   details 	|
-|   -----------------	|  -----------	|    -----------------------	|
+|---------------| --------------|---------------|
 | id 	| integer | not null, primary_key |
 | restaurant_id | integer | foreign_key, not null |
 | check_id 	| integer | foreign_key, not null |
 | user_id	| integer | foreign_key, not null|
-| any_debt	| boolean | default: false|
+| `split`	| boolean | `default: false`|
 | group_id| integer | foreign_key, allow null	|
 | friend_id| integer | foreign_key, allow null	|
 
