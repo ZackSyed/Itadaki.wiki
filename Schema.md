@@ -74,7 +74,7 @@
 |-------------| --------------|---------------|
 | `id` | integer | not null, `primary_key` |
 | `group_name` | string | not null, indexed |
-| `participant_id` | integer | `foreign_key`, allow null|
+| `participant_id` | integer | `foreign_key`, not null|
 
 + `participant_id` references `user` 
 +  index on `[group_name]`
