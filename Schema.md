@@ -16,7 +16,7 @@
 + `has_many` friends, checks (IOU's), groups, comments.
 
 
-## `Tabs's` 
+## `Tabs` 
 
 |  column name 	|   data type 	|   details 	|
 |---------------| --------------|---------------|
@@ -33,18 +33,19 @@
 + `lender_id` references `user`, a user who paid the bill. (leader of the group)
 + `restaurant_id` references `restaurant`
 
-## `Restaurant's`
+## `Restaurants`
 
 |  column name 	|   data type 	|   details 	|
 |---------------| --------------|---------------|
 | `id` 	| integer | not null, `primary_key` |
 | `name` | string | not null, indexed 	|
-| `location` | string | not null |
+| `longitude` | string | not null |
+| `latitude` | string | not null |
 
 + be able to map location, to keep track where each split occurred. 
 + index on `[name]`
 
-## `FRIENDS`
+## `Friends`
 
 |  column name 	|   data type 	|   details 	|
 |---------------| --------------|---------------|
@@ -56,7 +57,7 @@
 + `friend_id` references `user` 
 + `user_id` references `user`, who carries the friend list
 
-## `COMMENTS`
+## `Comments`
 
 |  column name 	|   data type 	|   details 	|
 |---------------| --------------|---------------|
@@ -68,7 +69,7 @@
 + `commenter_id` commentator references `user`
 + `tab_id` references `tab`
 
-## `GROUP`
+## `Group`
 
 | column name |  data type  | details 	|
 |-------------| --------------|---------------|
@@ -79,7 +80,7 @@
 + `participant_id` references `user` 
 +  index on `[group_name]`
 
-## `SPLIT` (Join table) 
+## `Split` (Join table) 
 
 |  column name 	| data type |  details 	|
 |---------------|--------------|---------------|
