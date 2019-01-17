@@ -16,7 +16,7 @@
 + `has_many` friends, checks (IOU's), groups, comments.
 
 
-## `Check's` 
+## `Tabs's` 
 
 |  column name 	|   data type 	|   details 	|
 |---------------| --------------|---------------|
@@ -61,12 +61,12 @@
 |  column name 	|   data type 	|   details 	|
 |---------------| --------------|---------------|
 | `id` 	| integer | not null, `primary_key` |
-| `check_id`	| string | not null |
+| `tab_id`	| string | not null |
 | `comment`	| body 	| not null |
 | `commenter_id`| integer | `foreign_key`, allow null|
 
 + `commenter_id` commentator references `user`
-+ `check_id` references `check`
++ `tab_id` references `tab`
 
 ## `GROUP`
 
@@ -84,7 +84,7 @@
 |  column name 	| data type |  details 	|
 |---------------|--------------|---------------|
 | `id` | integer | not null, `primary_key` |
-|`check_id`| integer| `foreign_key`, not null |
+|`tab_id`| integer| `foreign_key`, not null |
 | `user_id`| integer | `foreign_key`, not null|
 | `amount_owed`	| integer | allow null |
 | `paid` | boolean | `default: false` |
@@ -92,7 +92,7 @@
 
 + a joins table, to store information about a check/split all in one place. 
 + easy access, to delete or remove properties from a user. 
-+ `check_id` references `check`
++ `tab_id` references `tab`
 + `user_id` references `user`  
 
 
