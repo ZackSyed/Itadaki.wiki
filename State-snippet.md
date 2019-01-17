@@ -45,12 +45,14 @@
       1: {
         id: 1,
         name: "The Australian"
-        location: '28 W. 38th st, NY'
+        latitude: '40.750995499999995',
+        longitude: '-73.9884321'
       },
       14: {
         id: 14,
         name: "K-town"
-        location: '32nd st, NY'
+        latitude: '40.74750080613109',
+        longitude: '-73.98688495159149'
       }
     },
     friends: {
