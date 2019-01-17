@@ -38,7 +38,7 @@
       2: {
         id: 2,
         username: "beerBelly",
-        email: 'payme@gmail.com
+        email: 'payme@gmail.com'
       }
     },
     restaurants: {
