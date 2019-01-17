@@ -10,7 +10,7 @@
 | `password_digest` | string | not null |
 | `session_token` | string | not null  	|
 
-+ index on `[username, email], unique: true 
++ index on `[username, email], unique: true`
 + email is optional, they can subscribe for notifications
 + `has_one` debt, the total amount owed. 
 + `has_many` friends, checks (IOU's), groups, comments.
