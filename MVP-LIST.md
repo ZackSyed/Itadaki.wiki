@@ -17,6 +17,7 @@ itadaki, a splitwise clone, is a app that will help users keep track of tabs ope
 ### 4. friends / groups (01/27/2019, 1 days)
   + Logged in users can add friends
   + can also make groups to share a tab
+  + users can now only add friends to tabs 
 
 ### 5. map where tabs were open (01/30/2019, 3 day)
   + Users should be able to see on a map, where they have opened tabs. 
