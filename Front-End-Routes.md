@@ -1,8 +1,5 @@
-# routes from the frontend of my app
-
-# Routes
  
-# # Frontend Routes
+ # Frontend Routes
 
 Route: `/login` Login page
 
