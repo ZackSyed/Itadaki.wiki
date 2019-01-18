@@ -18,6 +18,7 @@
         name: "night out with boys",
         restaurantId: 14, 
         total: 100,
+        owe: 20,
         lenderId: 4,
         group_id: 2,
         settled: false,
@@ -29,6 +30,7 @@
         name: "K-town",
         restaurantId: 14, 
         total: 60,
+        owe: 15,
         lenderId: 1,
         settled: true,
         split_id: [1, 5],
@@ -39,6 +41,7 @@
         name: "The Australian",
         restaurantId: 1, 
         total: 25,
+        owe: 5,
         lenderId: 3,
         settled: false,
         split_id: [7, 9],
@@ -82,6 +85,15 @@
       }
     }
   },
+  splits: {
+      1: {
+        id: 1,
+        tab_id: 2,
+        restaurant_id: 3,
+        group_id: 1, 
+        total_owe: 20,
+      }
+    }
   ui: {
     loading: true/false
   },
