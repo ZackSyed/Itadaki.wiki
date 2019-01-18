@@ -3,6 +3,15 @@
 ```js 
 {
   entities: {
+    current_user: {
+      1: {
+        id: 1,
+        username: "ZackSyed",
+        tab_id: [1, 2, 3],
+        splits: [1, 3, 5],
+        friends: [4, 2, 7]
+      }
+    },
     tabs: {
       1: {
         id: 1,
@@ -11,7 +20,9 @@
         total: 100,
         lenderId: 4,
         group_id: 2,
-        settled: false
+        settled: false,
+        split_id: [2, 3],
+        comment_id: [1, 5]
       },
       2: {
         id: 2,
@@ -19,7 +30,9 @@
         restaurantId: 14, 
         total: 60,
         lenderId: 1,
-        settled: true
+        settled: true,
+        split_id: [1, 5],
+        comment_id: [2, 4]
       },
       3: {
         id: 3,
@@ -27,18 +40,9 @@
         restaurantId: 1, 
         total: 25,
         lenderId: 3,
-        settled: false
-      }
-    },
-    users: {
-      1: {
-        id: 1,
-        username: "ZackSyed"
-      },
-      2: {
-        id: 2,
-        username: "beerBelly",
-        email: 'payme@gmail.com'
+        settled: false,
+        split_id: [7, 9],
+        comment_id: [3, 7, 10]
       }
     },
     restaurants: {
@@ -55,24 +59,18 @@
         longitude: '-73.98688495159149'
       }
     },
-    friends: {
-      1: {
-        id: 1,
-        friend_id: [5, 14, 7],
-        user_id: 1,
-        accepted: 'false'
-      }
-    },
     groups: {
       1: {
         id: 1,
         group_name: "A/a crew"
-        participant_id: [1, 4, 6]
+        participant_id: [1, 4, 6],
+        tabs: [1, 3]
       },
       2: {
         id: 2,
         group_name: "Fantasy league"
-        participant_id: [10, 25, 2]
+        participant_id: [10, 25, 2],
+        tabs: [2]
       }
     },
     comments: {
