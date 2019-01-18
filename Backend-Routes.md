@@ -22,6 +22,7 @@
 
 - `GET /api/restaurants` - displays all restaurants user has opened tabs in
 - `GET /api/restaurants/:id` - can look at all the tabs associated to one restaurant
+- `post /api/tab_id/restaurants/new` - add a restaurant to a tab  
 
 ## `Friends`
 
@@ -31,7 +32,7 @@
 ## `Commenters`
 
 - `GET /api/comments` - displays all restaurants user has opened tabs in
-- `GET /api/commenter_id/comment/new` - make a new comment
+- `GET /api/user_id/tab_id/comment/new` - make a new comment
 
 ## `Groups`
 
