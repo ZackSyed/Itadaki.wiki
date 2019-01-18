@@ -30,7 +30,7 @@
 
 + `group_id` references `group`  
 + can be null if only splitting with one other person.
-+ `lender_id` references `user`, a user who paid the bill. (leader of the group)
++ `lender_id` references `user`, a user who paid the bill. 
 + `restaurant_id` references `restaurant`
 
 ## `Restaurants`
