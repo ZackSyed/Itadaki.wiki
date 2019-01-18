@@ -89,11 +89,11 @@
       1: {
         id: 1,
         tab_id: 2,
-        restaurant_id: 3,
-        group_id: 1, 
+        user_id: 1, 
         total_owe: 20,
+        paid: true
       }
-    }
+    },
   ui: {
     loading: true/false
   },
