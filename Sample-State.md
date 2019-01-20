@@ -15,7 +15,7 @@
     tabs: {
       1: {
         id: 1,
-        name: "night out with boys",
+        name: "night out",
         restaurantId: 14, 
         total: 100,
         owe: 20,
