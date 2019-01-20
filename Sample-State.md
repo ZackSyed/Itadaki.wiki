@@ -1,4 +1,4 @@
-# Sample State
+# State snippet for activity page
 
 ```js 
 {
