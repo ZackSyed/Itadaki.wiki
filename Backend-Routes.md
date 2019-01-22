@@ -16,7 +16,7 @@
 
 - `GET /api/tabs` - fetch all Bills
 - `GET /api/tabs/:id` - fetch Bill
-- `POST /api/:group_id/tabs/` - create a Bill
+- `POST /api/groups/:group_id/tabs/` - create a Bill
 
 ## `Restaurants`
 
@@ -32,7 +32,7 @@
 ## `Comments`
 
 - `GET /api/comments` - fetches all the comments
-- `GET /api/:user_id/:tab_id/comment/new` - make a new comment
+- `GET /api/tabs/:tab_id/comment/new` - make a new comment
 
 ## `Groups`
 
@@ -41,5 +41,5 @@
 
 ## `splits`
 
-- `post /api/:tab_id/split` - create new split on tab
+- `post /api/tabs/:tab_id/split` - create new split on tab
 - `patch /api/split/:id` - edit a split 
