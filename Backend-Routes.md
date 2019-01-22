@@ -14,27 +14,27 @@
 
 ## `Tabs`
 
-- `GET /api/tabs` - returns relevant Bills
-- `GET /api/tabs/:id` - returns Bill
-- `POST /api/tabs` - creates a Bill
+- `GET /api/tabs` - fetch all Bills
+- `GET /api/tabs/:id` - fetch Bill
+- `POST /api/tabs` - create a Bill
 
 ## `Restaurants`
 
-- `GET /api/restaurants` - displays all restaurants user has opened tabs in
-- `GET /api/restaurants/:id` - can look at all the tabs associated to one restaurant
-- `post /api/tab_id/restaurants/new` - add a restaurant to a tab  
+- `GET /api/restaurants` - fetches all restaurants user has opened tabs in
+- `GET /api/restaurants/:id` - fetch data for a single restaurant
+- `post /api/tabs/:tab_id/restaurants/new` - create a restaurant under a `tab_id`  
 
 ## `Friends`
 
-- `GET /api/friends` - displays all friends
-- `GET /api/friends/:id` - displays all the tabs opened with friend, also if in group together
+- `GET /api/friends` - fetched all friends
+- `GET /api/friends/:id` - fetches all data on a specific friend
 
-## `Commenters`
+## `Comments`
 
-- `GET /api/comments` - displays all restaurants user has opened tabs in
-- `GET /api/user_id/tab_id/comment/new` - make a new comment
+- `GET /api/comments` - fetches all the comments
+- `GET /api/:user_id/:tab_id/comment/new` - make a new comment
 
 ## `Groups`
 
-- `GET /api/groups` - displays all groups user is currently in
-- `GET /api/groups/:id` - display all the friends in the group and all the tabs
+- `GET /api/groups` - fetches all groups user is currently in
+- `GET /api/groups/:id` - fetch all the friends in the group and all the tabs
