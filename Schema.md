@@ -21,11 +21,11 @@
 |---------------| --------------|---------------|
 | `id` 	| integer | not null, `primary_key` 	|
 | `name` | string | not null     |
-| `restaurant_id`| integer | `foreign_key`, not null, indexed	|
+| `restaurant_id`| integer | `foreign_key`, allow null, indexed	|
 | `settled`| boolean | `default: false`	|
 | `total` | integer | not null	|
-| `group_id`| integer | `foreign_key`, allow null, indexed	|
-| `lender_id` | integer | `foreign_key`, allow null, indexed	|
+| `group_id`| integer | `foreign_key`, not null, indexed	|
+| `lender_id` | integer | `foreign_key`, not null, indexed	|
 
 + `group_id` references `group`  
 + can be null if only splitting with one other person.
@@ -84,7 +84,6 @@
 |-------------| --------------|---------------|
 | `id` | integer | not null, `primary_key` |
 | `group_name` | string | not null, indexed |
-| `participant_id` | integer | `foreign_key`, not null, indexed, unique|
 
 + `participant_id` references `user` 
 +  index on `[group_name]`
@@ -121,4 +120,5 @@
 + `user_id` references `user` 
 + index on `[group_id]`
 + index on `[user_id]`
++ index on `[:user_id, :group_id], unique: true`
 
