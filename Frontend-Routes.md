@@ -1,16 +1,37 @@
  
  # Frontend Routes
+ Itadaki frontend components structure: 
+    + `Root` 
+       + `App`
+         + `NavBar`
+         +  itadaki components 
+         + `Footer`
 
-Route: `/login` Login page
+The following routes, will be rendered in the itadaki component section. 
+ 
+ + `/` 
+    + `splash` 
 
-Route: `/signup` Sign Up
+ + `/login` 
+    + `LoginForm`
 
-Route: `/dashboard` Home page
+ + `/signup` 
+    + `SignupForm`
 
-Route: `/activity` feed page
+ + `/dashboard` 
+    + `TabIndex`
+      + `TabIndexItem`
 
-Route: `/friends/:friendId` Friend Page
+ + `/profile`
+    + `UserShow`
+      + `FriendIndex`
+      + `groupIndex`
 
-Route: `/Tab/Tab_id` Tab page 
+ + `friend/:friend_id`
+    + `FreindShow`
 
-Route: `/Tab/Tab_id/comments` Comments Page
+ + `/tabs/:tab_id`
+    + `TabShow`
+
+ + `/tabs/:tab_id/comments` 
+     + `CommentIndex`
