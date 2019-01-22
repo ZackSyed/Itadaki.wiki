@@ -84,10 +84,9 @@
 |-------------| --------------|---------------|
 | `id` | integer | not null, `primary_key` |
 | `group_name` | string | not null, indexed |
-
-+ `participant_id` references `user` 
+ 
 +  index on `[group_name]`
-+  index on `[participant_id], unique: true`
+
 
 ## `Split` (Join table) 
 
