@@ -3,13 +3,22 @@
 ```js 
 {
   entities: {
-    current_user: {
+    splits: {
+      1: {
+        id: 1,
+        tab_id: 2,
+        group_id: 2, 
+        amount_owed: 40,
+        paid: false
+      }
+    },
+    users: {
       1: {
         id: 1,
         username: "ZackSyed",
         tab_id: [1, 2, 3],
-        splits: [1, 3, 5],
-        friends: [4, 2, 7]
+        friends: [4, 2, 7],
+        group_id: [2]
       }
     },
     tabs: {
