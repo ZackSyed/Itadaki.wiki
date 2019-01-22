@@ -16,7 +16,7 @@
 
 - `GET /api/tabs` - fetch all Bills
 - `GET /api/tabs/:id` - fetch Bill
-- `POST /api/tabs` - create a Bill
+- `POST /api/:group_id/tabs/` - create a Bill
 
 ## `Restaurants`
 
@@ -38,3 +38,8 @@
 
 - `GET /api/groups` - fetches all groups user is currently in
 - `GET /api/groups/:id` - fetch all the friends in the group and all the tabs
+
+## `splits`
+
+- `post /api/:tab_id/split` - create new split on tab
+- `patch /api/split/:id` - edit a split 
