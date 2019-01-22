@@ -1,11 +1,11 @@
  
  # Frontend Routes
  Itadaki frontend components structure: 
-    + `Root` 
-       + `App`
-         + `NavBar`
-         +  itadaki components 
-         + `Footer`
++ `Root` 
+  + `App`
+     + `NavBar`
+     +  itadaki components 
+     + `Footer`
 
 The following routes, will be rendered in the itadaki component section. 
  
