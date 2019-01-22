@@ -3,6 +3,18 @@
 ```js 
 {
   entities: {
+    interactions: {
+      1: {
+        id: 1
+        group_id: 2, 
+        user_id: 1
+      }, 
+     2: {
+        id: 1
+        group_id: 4, 
+        user_id: 1
+      }
+    },
     splits: {
       1: {
         id: 1,
