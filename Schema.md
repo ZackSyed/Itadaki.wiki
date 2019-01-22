@@ -108,4 +108,17 @@
 + index on `[tab_id]`
 + index on `[user_id]`
 
+## `Interactions` (Join table) 
+
+|  column name 	| data type |  details 	|
+|---------------|--------------|---------------|
+| `id` | integer | not null, `primary_key` |
+| `group_id`| integer| `foreign_key`, not null, indexed |
+| `user_id`| integer | `foreign_key`, not null, indexed|
+
+
++ `group_id` references `group`
++ `user_id` references `user` 
++ index on `[group_id]`
++ index on `[user_id]`
 
