@@ -6,13 +6,12 @@
 |---------------| --------------|---------------|
 | `id` 	| integer | not null, `primary_key` |
 | `username` | string | not null, unique, indexed |
-| `email`| string| allow null, unique, indexed 	|
+| `email`| string| not null, unique, indexed 	|
 | `password_digest` | string | not null |
 | `session_token` | string | not null  	|
 
 + index on `[username], unique: true`
-+ index on `[email], unique: true`
-+ email is optional, they can subscribe for notifications 
++ index on `[email], unique: true` 
 + `has_many` friends, tabs, groups, comments.
 
 ## `Tabs` 
